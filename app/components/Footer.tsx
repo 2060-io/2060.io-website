@@ -141,7 +141,7 @@ export default function Footer() {
       <div className="border-t hairline">
         <div className="max-w-6xl mx-auto px-6 py-6 flex flex-wrap items-center justify-between gap-4 text-xs text-muted">
           <span>
-            © 2026 2060 OÜ · Ahtri tn 12, 10151 Tallinn, Estonia · reg. 16853041
+            © 2026 2060 OÜ · Narva mnt 5, 10117 Tallinn, Estonia · reg. 16853041
             · founded 2023
           </span>
           <ul className="flex gap-6">

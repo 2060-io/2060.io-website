@@ -40,7 +40,7 @@ console.log(
 // Activate an NDA version file from legal/ (admins can switch versions in
 // /admin/nda). Pins the file's sha384 on first activation; never re-pins a
 // changed file (that would defeat the integrity guarantee).
-const ndaFile = process.env.NDA_FILENAME ?? "nda-v1.md";
+const ndaFile = process.env.NDA_FILENAME ?? "nda-v2.md";
 try {
   const content = readFileSync(path.join(process.cwd(), "legal", ndaFile), "utf8");
   const hash = "sha384-" + crypto.createHash("sha384").update(content, "utf8").digest("base64");

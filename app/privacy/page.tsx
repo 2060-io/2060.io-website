@@ -30,7 +30,7 @@ export default function Page() {
         <div className="md:col-span-8">
           <address className="not-italic text-muted leading-relaxed">
             <strong className="text-fg text-lg block">2060 OÜ</strong>
-            Ahtri tn 12, 10151 Tallinn, Estonia
+            Narva mnt 5, 10117 Tallinn, Estonia
           </address>
           <dl className="grid sm:grid-cols-2 gap-x-10 gap-y-4 mt-6 text-sm">
             <div><dt className="text-xs tracking-wider uppercase text-muted">Registry code</dt><dd className="text-fg mt-1">16853041 (Estonia)</dd></div>

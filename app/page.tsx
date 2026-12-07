@@ -25,8 +25,8 @@ const structuredData = {
         "Independent research and engineering company building the infrastructure for a verifiable internet.",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Ahtri tn 12",
-        "postalCode": "10151",
+        "streetAddress": "Narva mnt 5",
+        "postalCode": "10117",
         "addressLocality": "Tallinn",
         "addressCountry": "EE",
       },
