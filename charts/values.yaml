@@ -86,7 +86,7 @@ dataroom:
   # Public origin for Auth.js (OAuth callbacks, links in emails).
   authUrl: https://2060.io
   # Which legal/ file the seed activates as the NDA.
-  ndaFilename: nda-v1.md
+  ndaFilename: nda-v2.md
   # Optional hosted raster logos for email headers (empty → text wordmarks).
   emailLogoUrl: ""
   emailVeranaLogoUrl: ""
