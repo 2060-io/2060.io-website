@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.17.3](https://github.com/2060-io/2060.io-website/compare/2060-io-website-v2.17.2...2060-io-website-v2.17.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* update 2060 OÜ registered address to Narva mnt 5, 10117 Tallinn ([943c023](https://github.com/2060-io/2060.io-website/commit/943c023aee8d17d9e0bf54c8aa60cb76e9c663f4))
+* update 2060 OÜ registered address to Narva mnt 5, 10117 Tallinn ([3fc67c0](https://github.com/2060-io/2060.io-website/commit/3fc67c09db298f1a73a2abf29ed24f5f894a8437))
+
 ## [2.17.2](https://github.com/2060-io/2060.io-website/compare/2060-io-website-v2.17.1...2060-io-website-v2.17.2) (2026-10-31)
 
 
